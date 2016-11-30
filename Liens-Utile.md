@@ -29,3 +29,19 @@ La communauté est très active, elle nous a donné de grands coups de mains, n'
 ------
 
 * [[SublimeText]]
+
+------
+
+* [[VirtualEnv]]
+
+------
+
+* [cssID](https://groups.google.com/forum/#!topic/mathjax-users/SzcF7AcaJvc)
+
+* Liens Divers
+1.  http://www.math.union.edu/~dpvc/transfer/mathjax/test-mouseclick.html
+2.  https://groups.google.com/forum/#!msg/mathjax-users/fRGv6pcCXiA/-ZBPBOVcbjMJ
+3.  http://stackoverflow.com/questions/32005466/right-cursor-position-between-mathjax-formulas
+4.  https://groups.google.com/forum/#!topic/mathjax-users/jGD78uLwPHQ
+
+
