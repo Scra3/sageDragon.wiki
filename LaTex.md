@@ -1,0 +1,3 @@
+LATEX est un langage et un système de composition de documents créé par Leslie Lamport en 19831,2. Plus exactement, il s'agit d'une collection de macro-commandes destinées à faciliter l'utilisation du « processeur de texte » TeX de Donald Knuth. Depuis 1993, il est maintenu par le LATEX3 Project team. La première version utilisée largement, appelée LaTeX2.09, est sortie en 1984. Une révision majeure, appelée LaTeX2ε, est sortie en 1991.
+
+![](http://img11.hostingpics.net/pics/519962Screenshotfrom20161128221657.png)
