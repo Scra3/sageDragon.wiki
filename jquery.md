@@ -12,4 +12,4 @@ La bibliothèque contient notamment les fonctionnalités suivantes :
 * Utilitaires (version du navigateur web…).
 
 
-[[Tutoriel W3C]](http://www.w3schools.com/jquery/default.asp)
+[Tutoriel W3C](http://www.w3schools.com/jquery/default.asp)
