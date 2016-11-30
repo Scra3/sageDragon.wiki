@@ -73,7 +73,7 @@ Mais ce serait long et fastidieux.
 
 ***
 
-# Vous pouvez désormais exécuter le [[jupyter]] [[notebook]] à l'aide de la commande suivante :
+# Vous pouvez désormais exécuter le [[jupyter]] [[notebooks]] à l'aide de la commande suivante :
 
 `./sage -n jupyter`
 
