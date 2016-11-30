@@ -11,5 +11,10 @@ Il permet l'utilisation simultanée et transparente de dizaines de logiciels sp�
 
 Grâce à [[SageMath]], il est possible de partager ou publier simplement vos feuilles de calcul, figures et graphiques en utilisant les fonctionnalités du bloc-note.
 
+***
+
 [Site Officiel]( http://www.sagemath.org/fr/)
+
+***
+
 [Documentation](http://www.sagemath.org/fr/documentation.html)
