@@ -22,30 +22,30 @@ La fonction activate_extension est appelé ce qui permet de load sageDragon en l
 `};`
 
 Ensuite la fonction load_extension dans le fichier utils.js est appelé : [[fonctions_utile]]
-
-`/**`
-     `* Load a single extension.`
-     `* @param  {string} extension - extension path.`
-     `* @return {Promise} that resolves to an extension module handle`
-     `*/`
-    `var load_extension = function (extension) {`
-        `return new Promise(function(resolve, reject) {`
-            `var ext_path = "nbextensions/" + extension;`
-            `requirejs([ext_path], function(module) {`
-                `if (!is_loaded(extension)) {`
-                    `console.log("Loading extension: " + extension);`
-                    `if (module.load_ipython_extension) {`
-                        `Promise.resolve(module.load_ipython_extension()).then(function() {`
-                            `resolve(module);`
-                        `}).catch(reject);`
-                    `}`
-                    `extensions_loaded.push(ext_path);`
-                `} else {`
-                    `console.log("Loaded extension already: " + extension);`
-                    `resolve(module);`
-                `}`
-            `}, function(err) {`
-                `reject(err);`
-            `});`
-        `});`
-    `};`
+`
+ /** 
+      * Load a single extension. 
+      * @param  {string} extension - extension path. 
+      * @return {Promise} that resolves to an extension module handle 
+      */ 
+     var load_extension = function (extension) { 
+         return new Promise(function(resolve, reject) { 
+             var ext_path = "nbextensions/" + extension; 
+             requirejs([ext_path], function(module) { 
+                 if (!is_loaded(extension)) { 
+                     console.log("Loading extension: " + extension); 
+                     if (module.load_ipython_extension) { 
+                         Promise.resolve(module.load_ipython_extension()).then(function() { 
+                             resolve(module); 
+                         }).catch(reject); 
+                     } 
+                     extensions_loaded.push(ext_path); 
+                 } else { 
+                     console.log("Loaded extension already: " + extension); 
+                     resolve(module); 
+                 } 
+             }, function(err) { 
+                 reject(err); 
+             }); 
+         }); 
+     }; `
