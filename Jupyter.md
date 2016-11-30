@@ -2,7 +2,9 @@
 
 [[Jupyter]] est un logiciel utilisé pour programmer en Julia, Python et R. Jupyter]] est une évolution du projet [[IPython]]. [[Jupyter]] permet de réaliser des [[notebook]], c'est-à-dire des programmes contenant à la fois du texte en markdown et du code en Julia, Python ou R. Ces [[notebook]] sont utilisés en science des données pour explorer et analyser des données.
 
-[[Github]] :[http://www.example.com https://github.com/jupyter] 
+***
+
+[Github](https://github.com/jupyter) 
 
 ***
 
