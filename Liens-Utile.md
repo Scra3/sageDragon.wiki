@@ -24,7 +24,7 @@ La communauté est très active, elle nous a donné de grands coups de mains, n'
 
 ------
 
-* [[javascrpit]]
+* [[javascript]]
 
 ------
 
