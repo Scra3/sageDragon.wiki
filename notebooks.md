@@ -1,0 +1,1 @@
+[[SageMath]] a deux modes d'utilisation, un mode bloc-note (ou [[notebook]]) dont l'interface est un navigateur web et un mode ligne de commande. Avec le mode bloc-note, vous n'êtes pas obligé d'installer [[SageMath]] sur votre ordinateur : [[SageMath]] fonctionne en mode client serveur et peut fonctionner sur un réseau (par exemple internet).
