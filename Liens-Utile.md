@@ -44,4 +44,7 @@ La communauté est très active, elle nous a donné de grands coups de mains, n'
 3.  http://stackoverflow.com/questions/32005466/right-cursor-position-between-mathjax-formulas
 4.  https://groups.google.com/forum/#!topic/mathjax-users/jGD78uLwPHQ
 
+------
+
+* [WikiDot SageDragon](http://sagedragon.wikidot.com/)
 
